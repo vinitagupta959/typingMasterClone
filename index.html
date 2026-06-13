@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Master UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="topbar">Type the highlighted character from the keyboard above as fast as you can.</div>
+        <div class="display" id="screen"></div>
+        <div class="keyboard">
+
+
+        </div>
+        <div class="keyboard">
+            <!-- Number + Symbol Row -->
+            <div class="row">
+                <div class="key" data-key="Backquote">
+                    <span class="top">~</span>
+                    <span class="bottom">`</span>
+                </div>
+
+                <div class="key" data-key="Digit1">
+                    <span class="top">!</span>
+                    <span class="bottom">1</span>
+                </div>
+
+                <div class="key" data-key="Digit2">
+                    <span class="top">@</span>
+                    <span class="bottom">2</span>
+                </div>
+
+                <div class="key" data-key="Digit3">
+                    <span class="top">#</span>
+                    <span class="bottom">3</span>
+                </div>
+
+                <div class="key" data-key="Digit4">
+                    <span class="top">$</span>
+                    <span class="bottom">4</span>
+                </div>
+
+                <div class="key" data-key="Digit5">
+                    <span class="top">%</span>
+                    <span class="bottom">5</span>
+                </div>
+
+                <div class="key" data-key="Digit6">
+                    <span class="top">^</span>
+                    <span class="bottom">6</span>
+                </div>
+
+                <div class="key" data-key="Digit7">
+                    <span class="top">&</span>
+                    <span class="bottom">7</span>
+                </div>
+
+                <div class="key" data-key="Digit8">
+                    <span class="top">*</span>
+                    <span class="bottom">8</span>
+                </div>
+
+                <div class="key" data-key="Digit9">
+                    <span class="top">(</span>
+                    <span class="bottom">9</span>
+                </div>
+
+                <div class="key" data-key="Digit0">
+                    <span class="top">)</span>
+                    <span class="bottom">0</span>
+                </div>
+
+                <div class="key" data-key="Minus">
+                    <span class="top">_</span>
+                    <span class="bottom">-</span>
+                </div>
+
+                <div class="key" data-key="Equal">
+                    <span class="top">+</span>
+                    <span class="bottom">=</span>
+                </div>
+
+                <div class="key wide" data-key="Backspace">BACK</div>
+            </div>
+
+
+            <!-- QWERTY -->
+            <div class="row">
+                <div class="key" data-key="KeyQ">Q</div>
+                <div class="key" data-key="KeyW">W</div>
+                <div class="key" data-key="KeyE">E</div>
+                <div class="key" data-key="KeyR">R</div>
+                <div class="key" data-key="KeyT">T</div>
+                <div class="key" data-key="KeyY">Y</div>
+                <div class="key" data-key="KeyU">U</div>
+                <div class="key" data-key="KeyI">I</div>
+                <div class="key" data-key="KeyO">O</div>
+                <div class="key" data-key="KeyP">P</div>
+
+                <!-- YAHAN -->
+                <div class="key" data-key="BracketLeft">
+                    <span class="top">{</span>
+                    <span class="bottom">[</span>
+                </div>
+
+                <div class="key" data-key="BracketRight">
+                    <span class="top">}</span>
+                    <span class="bottom">]</span>
+                </div>
+
+                <div class="key" data-key="Backslash">
+                    <span class="top">|</span>
+                    <span class="bottom">\</span>
+                </div>
+            </div>
+
+
+            <!-- ASDF -->
+            <div class="row">
+                <div class="key wide" data-key="CapsLock">CAPS</div>
+                <div class="key" data-key="KeyA">A</div>
+                <div class="key" data-key="KeyS">S</div>
+                <div class="key" data-key="KeyD">D</div>
+                <div class="key" data-key="KeyF">F</div>
+                <div class="key" data-key="KeyG">G</div>
+                <div class="key" data-key="KeyH">H</div>
+                <div class="key" data-key="KeyJ">J</div>
+                <div class="key" data-key="KeyK">K</div>
+                <div class="key" data-key="KeyL">L</div>
+                <div class="key" data-key="Semicolon">;</div>
+                <div class="key" data-key="Quote">'</div>
+                <div class="key wide" data-key="Enter">ENTER</div>
+            </div>
+
+            <!-- ZXCV -->
+            <div class="row">
+                <div class="key wide" data-key="ShiftLeft">SHIFT</div>
+                <div class="key" data-key="KeyZ">Z</div>
+                <div class="key" data-key="KeyX">X</div>
+                <div class="key" data-key="KeyC">C</div>
+                <div class="key" data-key="KeyV">V</div>
+                <div class="key" data-key="KeyB">B</div>
+                <div class="key" data-key="KeyN">N</div>
+                <div class="key" data-key="KeyM">M</div>
+                <div class="key" data-key="Comma">,</div>
+                <div class="key" data-key="Period">.</div>
+                <div class="key" data-key="Slash">/</div>
+                <div class="key wide" data-key="ShiftRight">SHIFT</div>
+            </div>
+
+            <!-- Space -->
+            <div class="row">
+                <div class="key space" data-key="Space">SPACE</div>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
